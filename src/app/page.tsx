@@ -313,6 +313,17 @@ export default function BooleanSimplifier() {
             )}
           </>
         )}
+
+        <footer style={{
+          textAlign: "center",
+          marginTop: "4rem",
+          color: "var(--text-muted)",
+          fontSize: "0.85rem",
+          fontStyle: "italic",
+          paddingBottom: "2rem"
+        }}>
+          What frustration does to Subrajit?
+        </footer>
       </div>
     </>
   );
